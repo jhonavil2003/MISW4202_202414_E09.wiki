@@ -3,7 +3,7 @@
 ## ASR 2
 * Como cliente cuando seleccione la generación de reportes quiero seleccionar los filtros correspondientes para poder analizar los datos las pqrs entrantes eso debe suceder generando un archivo bloqueado a edición y con contraseña del usuario quien genera el reporte.
 ## ASR 3
-* _______________________________
+* Como cliente cuando se presente alguna falla en el sistema quiero poder ponerme en contacto con soporte así sea fin de semana o festivo  para poder recibir la atención más oportuna para mitigar el problema esto debe suceder con un canal disponible ya sea telefónico , chat o bot disponible 24/7 para clientes.
 ## ASR 4
 * _______________________________
 ## ASR 5
