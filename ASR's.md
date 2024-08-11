@@ -27,4 +27,5 @@
 ## ASR 11 - Monitoreo del sistema
 * **Como** Cliente ABCall **cuando** los usuarios ingresen **dado que** el sistema opera normalmente **quiero** se realice un monitoreo de todo el sistema  **para** garantizar que todos los canales están disponibles y detectar las fallas que se presenten lo antes posible  **esto debe suceder** todo el tiempo
 
-## ASR 12 - Procesamiento de pagos electrónicos por transferencias de clientes
+## ASR 12 - Almacenamiento de toda la información 
+* **Como** Cliente ABCall **cuando** los usuarios ingresen **dado que** el sistema opera normalmente **quiero** se realice un monitoreo de todo el sistema  **para** garantizar que todos los canales están disponibles y detectar las fallas que se presenten lo antes posible  **esto debe suceder** todo el tiempo
