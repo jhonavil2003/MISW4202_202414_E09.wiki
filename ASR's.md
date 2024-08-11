@@ -9,9 +9,9 @@
 ## ASR 5
 * Como propietario, cuando se reciba una PQR en el canal de recepción basado en correos electrónicos, dado que el sistema opera normalmente, quiero que esta PQR sea procesada de forma automática para evitar la intervención de un gestor, este procesamiento debe suceder en menos de 5 segundos.
 ## ASR 6
-* **Como** Gestor de ABCall **cuando** estocásticamente inicie una modificación con la intención de adulterar un registro de un incidente de un cliente **dado que **el sistema esta bajo un ataque de vulnerabilidad de la integridad de la información **quiero** que ante esta acción el sistema inactive el almacenamiento del registro del incidente del cliente ante cualquier modificación indebida. **Esto debe suceder **el 100% de las veces.
+* **Como** Gestor de ABCall **cuando** estocásticamente inicie una modificación con la intención de adulterar un registro de un incidente de un cliente **dado que** el sistema esta bajo un ataque de vulnerabilidad de la integridad de la información **quiero** que ante esta acción el sistema inactive el almacenamiento del registro del incidente del cliente ante cualquier modificación no debida. **Esto debe suceder** el 100% de las veces que el incidente ocurra.
 ## ASR 7
-* _______________________________
+* **Como** Gestor de ABCall **cuando** periódicamente realice la búsqueda de audios o videos de llamadas **dado que** el sistema esta en operación normal o condiciones normales de funcionamiento **quiero** obtener y reproducir el audio o el video asociado a la búsqueda que he realizado. **Esto debe suceder** en menos de 2 segundos.
 ## ASR 8
 * _______________________________
 ## ASR 9
