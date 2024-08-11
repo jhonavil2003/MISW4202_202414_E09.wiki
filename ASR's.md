@@ -5,7 +5,7 @@
 ## ASR 3
 * Como cliente cuando se presente alguna falla en el sistema quiero poder ponerme en contacto con soporte así sea fin de semana o festivo  para poder recibir la atención más oportuna para mitigar el problema esto debe suceder con un canal disponible ya sea telefónico , chat o bot disponible 24/7 para clientes.
 ## ASR 4
-* Como cliente, quiero tener acceso a la facturación para poder ver cuanto adeudo y el detalle de los cargos realizados, esto debe suceder en menos de dos segundos.
+* Como cliente, cuando quiera tener acceso a la facturación dado que el sistema opera normalmente quiero poder ver cuanto adeudo y el detalle de los cargos realizados para conocer mi información, esto debe suceder en menos de dos segundos.
 ## ASR 5
 * Como propietario, cuando se reciba una PQR en el canal de recepción basado en correos electrónicos, dado que el sistema opera normalmente, quiero que esta PQR sea procesada de forma automática para evitar la intervención de un gestor, este procesamiento debe suceder en menos de 5 segundos.
 
