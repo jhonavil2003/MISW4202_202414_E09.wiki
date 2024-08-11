@@ -24,4 +24,7 @@
 ## ASR 10 - Procesamiento de pagos electrónicos por transferencias de clientes
 
 ## ASR 10 - Almacenamiento llamadas hasta por 10 años
-* **Como** Cliente ABCall **cuando** busque una llamada relizada en años anteriores **dado que** el sistema opera normalmente **quiero** poder reproducirla para analizarla y detectar fallas en el servicio ofrecido por un gestor **esto debe suceder** hasta por 10 años después que se generó la llamada.
+* **Como** Cliente ABCall **cuando** busque una llamada relizada en años anteriores **dado que** el sistema opera normalmente **quiero** poder reproducirla **para** analizarla y detectar fallas en el servicio ofrecido por un gestor **esto debe suceder** hasta por 10 años después que se generó la llamada.
+
+## ASR 11 - Monitoreo del sistema
+* **Como** Cliente ABCall **cuando** los usuarios ingresen **dado que** el sistema opera normalmente **quiero** se realice un monitoreo de todo el sistema  **para** garantizar que todos los canales están disponibles y detectar las fallas que se presenten lo antes posible  **esto debe suceder** todo el tiempo
