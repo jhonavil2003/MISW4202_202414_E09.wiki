@@ -8,12 +8,17 @@
 * Como cliente, cuando quiera tener acceso a la facturación dado que el sistema opera normalmente quiero poder ver cuanto adeudo y el detalle de los cargos realizados para conocer mi información, esto debe suceder en menos de dos segundos.
 ## ASR 5
 * Como propietario, cuando se reciba una PQR en el canal de recepción basado en correos electrónicos, dado que el sistema opera normalmente, quiero que esta PQR sea procesada de forma automática para evitar la intervención de un gestor, este procesamiento debe suceder en menos de 5 segundos.
-## ASR 6
+
+## ASR 6 - Control de vulnerabilidades por adulteración de registro de incidentes ya reportados
 * **Como** Gestor de ABCall **cuando** estocásticamente inicie una modificación con la intención de adulterar un registro de un incidente de un cliente **dado que** el sistema esta bajo un ataque de vulnerabilidad de la integridad de la información **quiero** que ante esta acción el sistema inactive el almacenamiento del registro del incidente del cliente ante cualquier modificación no debida. **Esto debe suceder** el 100% de las veces que el incidente ocurra.
-## ASR 7
+
+## ASR 7 - Búsqueda de audios o videos asociados llamadas por atención de incidentes
 * **Como** Gestor de ABCall **cuando** periódicamente realice la búsqueda de audios o videos de llamadas **dado que** el sistema esta en operación normal o condiciones normales de funcionamiento **quiero** obtener y reproducir el audio o el video asociado a la búsqueda que he realizado. **Esto debe suceder** en menos de 2 segundos.
-## ASR 8
-* _______________________________
-## ASR 9
-* _______________________________
-## ASR 10
+
+## ASR 8 - Procesamiento de llamadas entrantes ante altos picos de demanda
+* **Como** Sistema ABCall **cuando** periódicamente se requiera controlar 500 llamadas entrantes de clientes por peticiones, quejas o reclamos **dado que** la infraestructura del sistema esta bajos altos picos de demanda **quiero** gestionar el canal de comunicaciones para atender cada una de las llamadas **Esto debe suceder** en un tiempo menor o igual a 1 minuto
+
+## ASR 9 - Procesamiento de reportes de servicios y productos asociados a un cliente
+* **Como** Sistema ABCall **cuando** periódicamente se soliciten la generación de 100 informes consolidados del comportamiento de productos y servicios de uno o mas clientes **dado que** la infraestructura del sistema esta en operación normal **quiero** generar el total de las solicitudes de informes **Esto debe suceder** en un tiempo menor o igual a 1 minuto.
+
+## ASR 10 - Procesamiento de pagos electrónicos por transferencias de clientes
