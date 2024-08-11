@@ -27,5 +27,5 @@
 ## ASR 11 - Monitoreo del sistema
 **Como** Cliente ABCall **cuando** los usuarios ingresen **dado que** el sistema opera normalmente **quiero** se realice un monitoreo de todo el sistema  **para** garantizar que todos los canales están disponibles y detectar las fallas que se presenten lo antes posible  **esto debe suceder** todo el tiempo
 
-## ASR 12 - Almacenamiento de toda la información 
+## ASR 12 - Almacenamiento de la información en las comunicaciones del usuario
 **Como** Cliente ABCall **cuando** un usuario comparta información (texto, audio, video e imágenes) a través otros canales, como correo, chatbot o chat con un gestor **dado que** el sistema opera normalmente, **quiero** que se almacene y se garantice la integridad de los datos, **para** poder revisarla en caso de que se requiera, **esto debe suceder** en el 100% de las comunicaciones
