@@ -18,7 +18,8 @@
 ## ASR 8 - Procesamiento de llamadas entrantes ante altos picos de demanda
 * **Como** Sistema ABCall **cuando** periódicamente se requiera controlar 500 llamadas entrantes de clientes por peticiones, quejas o reclamos **dado que** la infraestructura del sistema esta bajos altos picos de demanda **quiero** gestionar el canal de comunicaciones para atender cada una de las llamadas **Esto debe suceder** en un tiempo menor o igual a 1 minuto
 
-## ASR 9 - Procesamiento de reportes de servicios y productos asociados a un cliente
+## ASR 9
+## Procesamiento de reportes de servicios y productos asociados a un cliente 
 * **Como** Sistema ABCall **cuando** periódicamente se soliciten la generación de 100 informes consolidados del comportamiento de productos y servicios de uno o mas clientes **dado que** la infraestructura del sistema esta en operación normal **quiero** generar el total de las solicitudes de informes **Esto debe suceder** en un tiempo menor o igual a 1 minuto.
 
 ## ASR 10 - Procesamiento de pagos electrónicos por transferencias de clientes
