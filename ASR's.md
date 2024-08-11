@@ -21,10 +21,10 @@
 ## ASR 9 - Procesamiento de reportes de servicios y productos asociados a un cliente 
 * **Como** Sistema ABCall **cuando** periódicamente se soliciten la generación de 50 informes consolidados del comportamiento de productos y servicios de uno o mas clientes **dado que** la infraestructura del sistema esta en operación normal **quiero** generar el total de las solicitudes de informes **Esto debe suceder** en un tiempo menor o igual a 1 minuto teniendo la posibilidad de generar 100 reportes por minuto en periodos de 30 minutos.
 
-## ASR 10 - Procesamiento de pagos electrónicos por transferencias de clientes
-
 ## ASR 10 - Almacenamiento llamadas hasta por 10 años
 * **Como** Cliente ABCall **cuando** busque una llamada relizada en años anteriores **dado que** el sistema opera normalmente **quiero** poder reproducirla **para** analizarla y detectar fallas en el servicio ofrecido por un gestor **esto debe suceder** hasta por 10 años después que se generó la llamada.
 
 ## ASR 11 - Monitoreo del sistema
 * **Como** Cliente ABCall **cuando** los usuarios ingresen **dado que** el sistema opera normalmente **quiero** se realice un monitoreo de todo el sistema  **para** garantizar que todos los canales están disponibles y detectar las fallas que se presenten lo antes posible  **esto debe suceder** todo el tiempo
+
+## ASR 12 - Procesamiento de pagos electrónicos por transferencias de clientes
