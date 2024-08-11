@@ -1,13 +1,13 @@
 ## ASR 1
-Como coordinador cuando seleccione lista las solicitudes (qprs) no atendidas por indisponibilidad en el sistema quiero poder ver la solicitud y saber el estado en se encuentra el los servicios de respuesta a la información de la solicitud prestada, para poder  reasignar la solicitud esto debe suceder de acuerdo el estado disponibilidad de servicios externos de proveedores.
+**Como** coordinador **cuando** seleccione lista las solicitudes (qprs) no atendidas por indisponibilidad en el sistema **quiero** poder ver la solicitud y saber el estado en se encuentra el los servicios de respuesta a la información de la solicitud prestada, **para** poder  reasignar la solicitud **esto debe suceder** de acuerdo el estado disponibilidad de servicios externos de proveedores.
 ## ASR 2
-Como cliente cuando seleccione la generación de reportes quiero seleccionar los filtros correspondientes para poder analizar los datos las pqrs entrantes eso debe suceder generando un archivo bloqueado a edición y con contraseña del usuario quien genera el reporte.
+**Como** cliente **cuando** seleccione la generación de reportes **quiero** seleccionar los filtros correspondientes **para** poder analizar los datos las pqrs entrantes **esto debe suceder** generando un archivo bloqueado a edición y con contraseña del usuario quien genera el reporte.
 ## ASR 3
-Como cliente cuando se presente alguna falla en el sistema quiero poder ponerme en contacto con soporte así sea fin de semana o festivo  para poder recibir la atención más oportuna para mitigar el problema esto debe suceder con un canal disponible ya sea telefónico , chat o bot disponible 24/7 para clientes.
+**Como** cliente **cuando** se presente alguna falla en el sistema **quiero** poder ponerme en contacto con soporte así sea fin de semana o festivo **para** poder recibir la atención más oportuna para mitigar el problema **esto debe suceder** con un canal disponible ya sea telefónico , chat o bot disponible 24/7 para clientes.
 ## ASR 4
-Como cliente, cuando quiera tener acceso a la facturación dado que el sistema opera normalmente quiero poder ver cuanto adeudo y el detalle de los cargos realizados para conocer mi información, esto debe suceder en menos de dos segundos.
+**Como cliente**, **cuando** quiera tener acceso a la facturación **dado** que el sistema opera normalmente **quiero** poder ver cuanto adeudo y el detalle de los cargos realizados **para** conocer mi información, **esto debe suceder** en menos de dos segundos.
 ## ASR 5
-Como propietario, cuando se reciba una PQR en el canal de recepción basado en correos electrónicos, dado que el sistema opera normalmente, quiero que esta PQR sea procesada de forma automática para evitar la intervención de un gestor, este procesamiento debe suceder en menos de 5 segundos.
+**Como** propietario, **cuando** se reciba una PQR en el canal de recepción basado en correos electrónicos, **dado** que el sistema opera normalmente, **quiero** que esta PQR sea procesada de forma automática **para** evitar la intervención de un gestor, **esto debe suceder** en menos de 5 segundos.
 
 ## ASR 6 - Control de vulnerabilidades por adulteración de registro de incidentes ya reportados
 **Como** Gestor de ABCall **cuando** estocásticamente inicie una modificación con la intención de adulterar un registro de un incidente de un cliente **dado que** el sistema esta bajo un ataque de vulnerabilidad de la integridad de la información **quiero** que ante esta acción el sistema inactive el almacenamiento del registro del incidente del cliente ante cualquier modificación no debida. **Esto debe suceder** el 100% de las veces que el incidente ocurra.
@@ -28,4 +28,4 @@ Como propietario, cuando se reciba una PQR en el canal de recepción basado en c
 **Como** Cliente ABCall **cuando** los usuarios ingresen **dado que** el sistema opera normalmente **quiero** se realice un monitoreo de todo el sistema  **para** garantizar que todos los canales están disponibles y detectar las fallas que se presenten lo antes posible  **esto debe suceder** todo el tiempo
 
 ## ASR 12 - Almacenamiento de toda la información 
-**Como** Cliente ABCall **cuando** los usuarios ingresen **dado que** el sistema opera normalmente **quiero** se realice un monitoreo de todo el sistema  **para** garantizar que todos los canales están disponibles y detectar las fallas que se presenten lo antes posible  **esto debe suceder** todo el tiempo
+**Como** Cliente ABCall **cuando** un usuario comparta información (texto, audio, video e imágenes) a través otros canales, como correo, chatbot o chat con un gestor **dado que** el sistema opera normalmente, **quiero** que se almacene y se garantice la integridad de los datos, **para** poder revisarla en caso de que se requiera, **esto debe suceder** en el 100% de las comunicaciones
