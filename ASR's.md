@@ -16,7 +16,7 @@
 * **Como** Gestor de ABCall **cuando** periódicamente realice la búsqueda de audios o videos de llamadas **dado que** el sistema esta en operación normal o condiciones normales de funcionamiento **quiero** obtener y reproducir el audio o el video asociado a la búsqueda que he realizado. **Esto debe suceder** en menos de 2 segundos.
 
 ## ASR 8 - Procesamiento de llamadas entrantes ante altos picos de demanda
-* **Como** Sistema ABCall **cuando** periódicamente se requiera controlar 500 llamadas entrantes de clientes por peticiones, quejas o reclamos **dado que** la infraestructura del sistema esta bajos altos picos de demanda **quiero** gestionar el canal de comunicaciones para atender cada una de las llamadas **Esto debe suceder** en un tiempo menor o igual a 1 minuto
+* **Como** Sistema ABCall **cuando** periódicamente se requiera controlar 500 llamadas entrantes de clientes por peticiones, quejas o reclamos **dado que** la infraestructura del sistema esta en altos picos de demanda **quiero** gestionar el canal de comunicaciones para atender cada una de las llamadas **Esto debe suceder** en un tiempo menor o igual a 1 minuto
 
 ## ASR 9 - Procesamiento de reportes de servicios y productos asociados a un cliente 
 * **Como** Sistema ABCall **cuando** periódicamente se soliciten la generación de 50 informes consolidados del comportamiento de productos y servicios de uno o mas clientes **dado que** la infraestructura del sistema esta en operación normal **quiero** generar el total de las solicitudes de informes **Esto debe suceder** en un tiempo menor o igual a 1 minuto teniendo la posibilidad de generar 100 reportes por minuto en periodos de 30 minutos.
