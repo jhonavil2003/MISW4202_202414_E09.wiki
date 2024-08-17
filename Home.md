@@ -6,7 +6,7 @@
 | Moreno Paez | Miguel Angel | ma.moreno2@uniandes.edu.co | apohies |
 | Negrete Castillo | Rafael Eduardo | r.negrete@uniandes.edu.co | Rafaelneg |
 | Castaño | Juan | j.castanor@uniandes.edu.co|jcastanorios|
-| Ruiz Villota | David Alejandro| dr.villota@uniandes.edu.co|______|
+| Ruiz Villota | David Alejandro| dr.villota@uniandes.edu.co|drvillota|
 
 
 
