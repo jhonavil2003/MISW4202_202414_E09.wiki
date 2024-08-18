@@ -7,7 +7,7 @@
 ## ASR 4
 **Como cliente**, **cuando** quiera tener acceso a la facturación **dado** que el sistema opera normalmente **quiero** poder ver cuanto adeudo y el detalle de los cargos realizados **para** conocer mi información, **esto debe suceder** en menos de dos segundos.
 ## ASR 5
-**Como** propietario, **cuando** se reciba una PQR en el canal de recepción basado en correos electrónicos, **dado** que el sistema opera normalmente, **quiero** que esta PQR sea procesada de forma automática **para** evitar la intervención de un gestor, **esto debe suceder** en menos de 5 segundos.
+**Como** propietario, **cuando** se reciba una PQR en el canal de recepción basado en correos electrónicos, **dado** que el sistema opera normalmente, **quiero** que esta PQR sea procesada de forma automática **para** evitar la intervención de un gestor, **esto debe suceder** en menos de 0.5 segundos.
 
 ## ASR 6 - Control de vulnerabilidades por adulteración de registro de incidentes ya reportados
 **Como** Gestor de ABCall **cuando** estocásticamente inicie una modificación con la intención de adulterar un registro de un incidente de un cliente **dado que** el sistema esta bajo un ataque de vulnerabilidad de la integridad de la información **quiero** que ante esta acción el sistema inactive el almacenamiento del registro del incidente del cliente ante cualquier modificación no debida. **Esto debe suceder** el 100% de las veces que el incidente ocurra.
